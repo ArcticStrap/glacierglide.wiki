@@ -1,0 +1,1 @@
+This page contains general aspects of developing extensions for this project.
